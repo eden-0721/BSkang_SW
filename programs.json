@@ -66,8 +66,8 @@
    "icon": "icon-64.png",
    "kind": "web",
    "private": true,
-   "version": "0.46.0",
-   "date": "2026-10-13",
+   "version": "0.62.0",
+   "date": "2026-11-30",
    "web": {
     "url": "https://via.badboysbk.workers.dev"
    },
