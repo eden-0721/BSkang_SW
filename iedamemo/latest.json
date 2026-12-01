@@ -3,8 +3,8 @@
  "name": "iedaMemo",
  "description": "PDF를 보며 적은 메모가 페이지와 녹음에 저절로 이어지는 노트",
  "kind": "web",
- "version": "0.100.0",
- "date": "2026-11-04",
+ "version": "0.100.1",
+ "date": "2026-12-01",
  "channel": "release",
  "web": {
   "url": "https://iedamemo.badboysbk.workers.dev"
@@ -15,6 +15,14 @@
  "source": "https://github.com/eden-0721/memo",
  "private": true,
  "notes": [
+  {
+   "v": "0.100.1",
+   "date": "2026-12-01",
+   "title": "왼쪽 메뉴 접기 고침",
+   "items": [
+    "왼쪽 메뉴 폭을 끌어서 바꾼 뒤에는 접어도 폭이 그대로 남던 문제를 고쳤어요. 접으면 아이콘 줄만 남고, 펴면 정해 둔 폭으로 돌아와요"
+   ]
+  },
   {
    "v": "0.100.0",
    "date": "2026-11-04",
