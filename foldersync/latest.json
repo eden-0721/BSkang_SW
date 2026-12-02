@@ -2,17 +2,28 @@
  "app": "foldersync",
  "name": "FolderSync",
  "description": "노트북에 만든 폴더만 PC 원본과 양방향으로 맞추는 실시간 폴더 동기화 · 외장하드 백업",
- "version": "0.3.0",
+ "version": "0.4.0",
  "date": "2026-12-02",
  "channel": "release",
- "tag": "v0.3.0",
+ "tag": "v0.4.0",
  "setup": {
-  "file": "FolderSync_0.3.0_x64-setup.exe",
-  "url": "https://github.com/eden-0721/foldersync-releases/releases/download/v0.3.0/FolderSync_0.3.0_x64-setup.exe",
-  "sha256": "fac8869da5db4b14df81dae49a37cba12d98092d0bb3aae1c2c1d8d3f035c714",
-  "size": 3064717
+  "file": "FolderSync_0.4.0_x64-setup.exe",
+  "url": "https://github.com/eden-0721/foldersync-releases/releases/download/v0.4.0/FolderSync_0.4.0_x64-setup.exe",
+  "sha256": "1344c06f309104aae6e4d5f0eb20ba89f0a5b3b7384c065af365020a8d1b7670",
+  "size": 3078346
  },
  "notes": [
+  {
+   "v": "0.4.0",
+   "date": "2026-12-02",
+   "title": "업데이트",
+   "items": [
+    "한 번 동기화와 실시간 동기화 분리: [동기화]는 미리보기 후 반영, [실시간 동기화 시작/중지]",
+    "작업을 만들면 저장만 하고 동기화하지 않음",
+    "전체 작업 파일(.syncset): 전체 저장·열기, 실행하면 모든 작업 실시간 동기화, 로그인할 때 실행 스위치",
+    "위젯: 작업마다 방식·실시간 여부·마지막 동기화·대기 파일·[동기화], 최근 기록"
+   ]
+  },
   {
    "v": "0.3.0",
    "date": "2026-12-02",
@@ -53,7 +64,7 @@
    ]
   }
  ],
- "page": "https://github.com/eden-0721/foldersync-releases/releases/tag/v0.3.0",
+ "page": "https://github.com/eden-0721/foldersync-releases/releases/tag/v0.4.0",
  "private": false,
  "source": "https://github.com/eden-0721/foldersync"
 }
