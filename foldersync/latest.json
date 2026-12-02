@@ -2,17 +2,27 @@
  "app": "foldersync",
  "name": "FolderSync",
  "description": "노트북에 만든 폴더만 PC 원본과 양방향으로 맞추는 실시간 폴더 동기화 · 외장하드 백업",
- "version": "0.5.1",
+ "version": "0.6.0",
  "date": "2026-12-02",
  "channel": "release",
- "tag": "v0.5.1",
+ "tag": "v0.6.0",
  "setup": {
-  "file": "FolderSync_0.5.1_x64-setup.exe",
-  "url": "https://github.com/eden-0721/foldersync-releases/releases/download/v0.5.1/FolderSync_0.5.1_x64-setup.exe",
-  "sha256": "a8b0a473928dc5f341f5948e98cce1477e7fc50c9416a9900f27e3fe3b7c1ffb",
-  "size": 3089586
+  "file": "FolderSync_0.6.0_x64-setup.exe",
+  "url": "https://github.com/eden-0721/foldersync-releases/releases/download/v0.6.0/FolderSync_0.6.0_x64-setup.exe",
+  "sha256": "186b97f602371e91e0a19cb487a8f2852a2edcb36025f53c0bf5e99ceebb7980",
+  "size": 3096000
  },
  "notes": [
+  {
+   "v": "0.6.0",
+   "date": "2026-12-02",
+   "title": "업데이트",
+   "items": [
+    "충돌 처리: 양쪽에서 고치면 최신 것으로 맞춤(충돌본 안 만듦), 예전 것은 보관함에(설정으로 바로 지우기 가능)",
+    "작업 설정에서 '내가 정할 때까지 그대로 두기' 선택 가능",
+    "작업 화면 '확인할 것' 탭: 결정 대기 충돌을 [최신 것으로]/[한쪽 것으로]/[둘 다 남기기]로 정하기, 자동으로 맞춘 충돌, 크기 제한·대기·실패 파일"
+   ]
+  },
   {
    "v": "0.5.1",
    "date": "2026-12-02",
@@ -131,7 +141,7 @@
    ]
   }
  ],
- "page": "https://github.com/eden-0721/foldersync-releases/releases/tag/v0.5.1",
+ "page": "https://github.com/eden-0721/foldersync-releases/releases/tag/v0.6.0",
  "private": false,
  "source": "https://github.com/eden-0721/foldersync"
 }
