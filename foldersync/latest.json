@@ -2,17 +2,26 @@
  "app": "foldersync",
  "name": "FolderSync",
  "description": "노트북에 만든 폴더만 PC 원본과 양방향으로 맞추는 실시간 폴더 동기화 · 외장하드 백업",
- "version": "0.6.1",
+ "version": "0.6.2",
  "date": "2026-12-02",
  "channel": "release",
- "tag": "v0.6.1",
+ "tag": "v0.6.2",
  "setup": {
-  "file": "FolderSync_0.6.1_x64-setup.exe",
-  "url": "https://github.com/eden-0721/foldersync-releases/releases/download/v0.6.1/FolderSync_0.6.1_x64-setup.exe",
-  "sha256": "38e5efce6993ca13b2f7fc0bff788d6cf8f04dd9f217c407f69bdf689a96a716",
-  "size": 3097809
+  "file": "FolderSync_0.6.2_x64-setup.exe",
+  "url": "https://github.com/eden-0721/foldersync-releases/releases/download/v0.6.2/FolderSync_0.6.2_x64-setup.exe",
+  "sha256": "c67af411cca636be558d58a42c352d69a7c1e3b50bec48b38a04b098b888aecf",
+  "size": 3101952
  },
  "notes": [
+  {
+   "v": "0.6.2",
+   "date": "2026-12-02",
+   "title": "업데이트",
+   "items": [
+    "폴더를 옮기거나 이름을 바꾸면 지우고 새로 만들지 않고 그대로 옮김 (크기 제한으로 안 보낸 파일이나 빈 하위 폴더가 있어도)",
+    "기록에 '이동' / '이름 변경' / '빈 폴더 정리'로 표시"
+   ]
+  },
   {
    "v": "0.6.1",
    "date": "2026-12-02",
@@ -149,7 +158,7 @@
    ]
   }
  ],
- "page": "https://github.com/eden-0721/foldersync-releases/releases/tag/v0.6.1",
+ "page": "https://github.com/eden-0721/foldersync-releases/releases/tag/v0.6.2",
  "private": false,
  "source": "https://github.com/eden-0721/foldersync"
 }
