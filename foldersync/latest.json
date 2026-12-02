@@ -2,17 +2,26 @@
  "app": "foldersync",
  "name": "FolderSync",
  "description": "노트북에 만든 폴더만 PC 원본과 양방향으로 맞추는 실시간 폴더 동기화 · 외장하드 백업",
- "version": "0.8.2",
+ "version": "0.8.3",
  "date": "2026-12-03",
  "channel": "release",
- "tag": "v0.8.2",
+ "tag": "v0.8.3",
  "setup": {
-  "file": "FolderSync_0.8.2_x64-setup.exe",
-  "url": "https://github.com/eden-0721/foldersync-releases/releases/download/v0.8.2/FolderSync_0.8.2_x64-setup.exe",
-  "sha256": "9a77312c866beea499950d70865d7bb3f98aa6d1c1dd9a35d665c6af602e6111",
-  "size": 3201912
+  "file": "FolderSync_0.8.3_x64-setup.exe",
+  "url": "https://github.com/eden-0721/foldersync-releases/releases/download/v0.8.3/FolderSync_0.8.3_x64-setup.exe",
+  "sha256": "c67cff14c4f440d41d2508bc76a69e64c3e5beff2016ded561a22c25dfa99edf",
+  "size": 3204800
  },
  "notes": [
+  {
+   "v": "0.8.3",
+   "date": "2026-12-03",
+   "title": "업데이트",
+   "items": [
+    "위젯에 작업마다 파일 수·용량, 오늘 바뀐 수와 7일 막대, 충돌·대기 표시 추가 (크기는 그대로)",
+    "위젯 [동기화]는 바로 맞춤"
+   ]
+  },
   {
    "v": "0.8.2",
    "date": "2026-12-03",
@@ -210,7 +219,7 @@
    ]
   }
  ],
- "page": "https://github.com/eden-0721/foldersync-releases/releases/tag/v0.8.2",
+ "page": "https://github.com/eden-0721/foldersync-releases/releases/tag/v0.8.3",
  "private": false,
  "source": "https://github.com/eden-0721/foldersync"
 }
