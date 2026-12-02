@@ -2,17 +2,28 @@
  "app": "foldersync",
  "name": "FolderSync",
  "description": "노트북에 만든 폴더만 PC 원본과 양방향으로 맞추는 실시간 폴더 동기화 · 외장하드 백업",
- "version": "0.2.2",
+ "version": "0.3.0",
  "date": "2026-12-02",
  "channel": "release",
- "tag": "v0.2.2",
+ "tag": "v0.3.0",
  "setup": {
-  "file": "FolderSync_0.2.2_x64-setup.exe",
-  "url": "https://github.com/eden-0721/foldersync-releases/releases/download/v0.2.2/FolderSync_0.2.2_x64-setup.exe",
-  "sha256": "0356805a693d656e598c1c41bb8379fc12ef1daa0ccd2f3f00e51f525871b271",
-  "size": 3060925
+  "file": "FolderSync_0.3.0_x64-setup.exe",
+  "url": "https://github.com/eden-0721/foldersync-releases/releases/download/v0.3.0/FolderSync_0.3.0_x64-setup.exe",
+  "sha256": "fac8869da5db4b14df81dae49a37cba12d98092d0bb3aae1c2c1d8d3f035c714",
+  "size": 3064717
  },
  "notes": [
+  {
+   "v": "0.3.0",
+   "date": "2026-12-02",
+   "title": "업데이트",
+   "items": [
+    "동기화 방식 선택: 모으기 · 양방향 · 미러(한 방향) · 업데이트(한 방향)",
+    "한 방향은 원본/대상을 고르고 [방향 바꾸기] 가능",
+    "미러: 대상을 원본과 똑같이, 대상에만 있는 것은 보관함으로",
+    "업데이트: 새로 생기거나 바뀐 파일만 복사, 지우지 않음"
+   ]
+  },
   {
    "v": "0.2.2",
    "date": "2026-12-02",
@@ -42,7 +53,7 @@
    ]
   }
  ],
- "page": "https://github.com/eden-0721/foldersync-releases/releases/tag/v0.2.2",
+ "page": "https://github.com/eden-0721/foldersync-releases/releases/tag/v0.3.0",
  "private": false,
  "source": "https://github.com/eden-0721/foldersync"
 }
