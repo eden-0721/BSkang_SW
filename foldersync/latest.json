@@ -2,17 +2,27 @@
  "app": "foldersync",
  "name": "FolderSync",
  "description": "노트북에 만든 폴더만 PC 원본과 양방향으로 맞추는 실시간 폴더 동기화 · 외장하드 백업",
- "version": "0.8.1",
+ "version": "0.8.2",
  "date": "2026-12-03",
  "channel": "release",
- "tag": "v0.8.1",
+ "tag": "v0.8.2",
  "setup": {
-  "file": "FolderSync_0.8.1_x64-setup.exe",
-  "url": "https://github.com/eden-0721/foldersync-releases/releases/download/v0.8.1/FolderSync_0.8.1_x64-setup.exe",
-  "sha256": "959abb3936d1a23ebb67d622b7197229bbcd70226e84edff11c0399c8c0914a1",
-  "size": 3201220
+  "file": "FolderSync_0.8.2_x64-setup.exe",
+  "url": "https://github.com/eden-0721/foldersync-releases/releases/download/v0.8.2/FolderSync_0.8.2_x64-setup.exe",
+  "sha256": "9a77312c866beea499950d70865d7bb3f98aa6d1c1dd9a35d665c6af602e6111",
+  "size": 3201912
  },
  "notes": [
+  {
+   "v": "0.8.2",
+   "date": "2026-12-03",
+   "title": "업데이트",
+   "items": [
+    "새 작업 만들기에서 폴더 고르는 칸을 작고 알아보기 쉽게",
+    "'1단계·2단계' 대신 '바로 안 폴더·한 칸 더 안쪽 폴더'와 실제 경로 예시",
+    "'경로 폴더'를 '지나가는 폴더'로"
+   ]
+  },
   {
    "v": "0.8.1",
    "date": "2026-12-03",
@@ -200,7 +210,7 @@
    ]
   }
  ],
- "page": "https://github.com/eden-0721/foldersync-releases/releases/tag/v0.8.1",
+ "page": "https://github.com/eden-0721/foldersync-releases/releases/tag/v0.8.2",
  "private": false,
  "source": "https://github.com/eden-0721/foldersync"
 }
