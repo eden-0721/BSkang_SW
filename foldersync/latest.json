@@ -2,17 +2,27 @@
  "app": "foldersync",
  "name": "FolderSync",
  "description": "노트북에 만든 폴더만 PC 원본과 양방향으로 맞추는 실시간 폴더 동기화 · 외장하드 백업",
- "version": "0.4.2",
+ "version": "0.4.3",
  "date": "2026-12-02",
  "channel": "release",
- "tag": "v0.4.2",
+ "tag": "v0.4.3",
  "setup": {
-  "file": "FolderSync_0.4.2_x64-setup.exe",
-  "url": "https://github.com/eden-0721/foldersync-releases/releases/download/v0.4.2/FolderSync_0.4.2_x64-setup.exe",
-  "sha256": "491f3899af9292068cd6f1e705e63e685db8313f0abbde53634607019c4c077d",
-  "size": 3081822
+  "file": "FolderSync_0.4.3_x64-setup.exe",
+  "url": "https://github.com/eden-0721/foldersync-releases/releases/download/v0.4.3/FolderSync_0.4.3_x64-setup.exe",
+  "sha256": "c753c367375472fea2b17563ee5e4dae983a88450f6081a10de7fd80b03d6dd8",
+  "size": 3081687
  },
  "notes": [
+  {
+   "v": "0.4.3",
+   "date": "2026-12-02",
+   "title": "업데이트",
+   "items": [
+    "중요 고침: 모으기 작업에서 동기화 폴더 안의 하위 폴더(예: 회사1/walk/)가 제대로 동기화되지 않던 문제",
+    "노트북 하위 폴더 파일이 PC로 복사된 뒤 노트북 보관함으로 옮겨지던 것 (PC에는 남아 있음) — 업데이트하면 PC에서 다시 노트북으로 내려와요",
+    "PC 하위 폴더 파일이 노트북으로 내려오지 않던 것"
+   ]
+  },
   {
    "v": "0.4.2",
    "date": "2026-12-02",
@@ -84,7 +94,7 @@
    ]
   }
  ],
- "page": "https://github.com/eden-0721/foldersync-releases/releases/tag/v0.4.2",
+ "page": "https://github.com/eden-0721/foldersync-releases/releases/tag/v0.4.3",
  "private": false,
  "source": "https://github.com/eden-0721/foldersync"
 }
