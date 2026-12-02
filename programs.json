@@ -84,7 +84,7 @@
    "icon": "icon-64.png",
    "kind": "web",
    "private": true,
-   "version": "0.102.0",
+   "version": "0.103.0",
    "date": "2026-12-02",
    "web": {
     "url": "https://iedamemo.badboysbk.workers.dev"
