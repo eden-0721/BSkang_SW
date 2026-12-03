@@ -2,24 +2,34 @@
  "app": "networkshare",
  "name": "NetworkShare",
  "description": "내 PC·노트북끼리 폴더 공유, 드라이브 연결, 짝 맺기를 한 창에서",
- "version": "0.2.1",
+ "version": "0.2.2",
  "date": "2026-12-03",
  "channel": "release",
- "tag": "networkshare-v0.2.1",
+ "tag": "networkshare-v0.2.2",
  "setup": {
-  "file": "NetworkShare_0.2.1_x64-setup.exe",
-  "url": "https://github.com/eden-0721/BSkang_SW/releases/download/networkshare-v0.2.1/NetworkShare_0.2.1_x64-setup.exe",
-  "sha256": "ef9fd83808b60f69717a4ec3c89fe5a0c12d3708342b69ce04c95a00d647b036",
-  "size": 1417566
+  "file": "NetworkShare_0.2.2_x64-setup.exe",
+  "url": "https://github.com/eden-0721/BSkang_SW/releases/download/networkshare-v0.2.2/NetworkShare_0.2.2_x64-setup.exe",
+  "sha256": "5d5caf0a035b5bc22dc6208228330e543b28ca67f1911f2f84ab2691ab3f3a7e",
+  "size": 1417922
  },
  "update": {
   "file": "networkshare.exe",
-  "url": "https://github.com/eden-0721/BSkang_SW/releases/download/networkshare-v0.2.1/networkshare.exe",
-  "sha256": "c28023f0bb39e695804e91a9852be91263b7a24425c1d6cb8c842d2a4015e227",
-  "size": 3954688,
-  "signature": "0e6f1cf1518040071001e291902cd478ccef46a48b4c4a27cbbdde04b76ba19552b6fab8f3da849e62abb14f5f0edd070fa692dd48c83443b3ecb48fa18d6a01"
+  "url": "https://github.com/eden-0721/BSkang_SW/releases/download/networkshare-v0.2.2/networkshare.exe",
+  "sha256": "7a9f94fee670cac68e133112ff7892b8434e2b782789140490598c8208547d81",
+  "size": 3955712,
+  "signature": "63275e4f5b275b9e1afbc0cfdfe31a0edde3aef04916e8d752083cd705ecf567629a1d3ac3ca91a46bb5abcb2cd8f6ff30db0003b4cca096a424c46f67bd770d"
  },
  "notes": [
+  {
+   "v": "0.2.2",
+   "date": "2026-12-03",
+   "title": "업데이트",
+   "items": [
+    "새 버전을 줄 수 있는 기기만 받을 곳으로 보여요",
+    "기기에서 받기가 실패하면 인터넷에서 받아요",
+    "새 버전을 넘겨줄 준비를 더 빨리 마쳐요"
+   ]
+  },
   {
    "v": "0.2.1",
    "date": "2026-12-03",
@@ -40,7 +50,7 @@
    ]
   }
  ],
- "page": "https://github.com/eden-0721/BSkang_SW/releases/tag/networkshare-v0.2.1",
+ "page": "https://github.com/eden-0721/BSkang_SW/releases/tag/networkshare-v0.2.2",
  "private": false,
  "source": "https://github.com/eden-0721/networkshare"
 }
