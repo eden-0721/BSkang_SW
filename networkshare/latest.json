@@ -1,0 +1,38 @@
+{
+ "app": "networkshare",
+ "name": "NetworkShare",
+ "description": "내 PC·노트북끼리 폴더 공유, 드라이브 연결, 짝 맺기를 한 창에서",
+ "version": "0.2.0",
+ "date": "2026-12-03",
+ "channel": "release",
+ "tag": "networkshare-v0.2.0",
+ "setup": {
+  "file": "NetworkShare_0.2.0_x64-setup.exe",
+  "url": "https://github.com/eden-0721/BSkang_SW/releases/download/networkshare-v0.2.0/NetworkShare_0.2.0_x64-setup.exe",
+  "sha256": "df3ea04bcf891453e9e16fc1dd9bfde8488b5ce90aae4900346c99062ee7a76d",
+  "size": 1415428
+ },
+ "update": {
+  "file": "networkshare.exe",
+  "url": "https://github.com/eden-0721/BSkang_SW/releases/download/networkshare-v0.2.0/networkshare.exe",
+  "sha256": "9aba6b37f9a7d273cd4908e3cdc7fc5b724242b305ad8f13fc54c454a743d23f",
+  "size": 3951104,
+  "signature": "e42775dbc4ad8a9d43568053e612b337cdae4738805d970e1ddd1bcbc0e0605f0cf60a7162d8d8ea6c1701cc0f7d0a7f117bc243cce456c90f35cac523e2720f"
+ },
+ "notes": [
+  {
+   "v": "0.2.0",
+   "date": "2026-12-03",
+   "title": "업데이트",
+   "items": [
+    "새 버전 받기: 짝 맺은 기기에 새 버전이 있으면 거기서 바로(인터넷 필요 없음), 없으면 다운로드 페이지에서",
+    "공유 만들기·중지: 공유 계정이 이미 폴더에 접근할 수 있으면 파일마다 권한을 쓰지 않아 바로 끝남",
+    "확인창이 뜨지 않는 PC에서는 '적용 중'으로 안내",
+    "다른 계정으로 연결돼 있으면 앱에서 끊고 다시 연결"
+   ]
+  }
+ ],
+ "page": "https://github.com/eden-0721/BSkang_SW/releases/tag/networkshare-v0.2.0",
+ "private": false,
+ "source": "https://github.com/eden-0721/networkshare"
+}
