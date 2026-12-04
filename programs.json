@@ -175,7 +175,7 @@
    "icon": "icon-64.png",
    "kind": "web",
    "private": true,
-   "version": "0.21.2",
+   "version": "0.22.0",
    "date": "2026-12-04",
    "web": {
     "url": "https://ledger.badboysbk.workers.dev"
