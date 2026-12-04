@@ -2,70 +2,36 @@
  "app": "networkshare",
  "name": "NetworkShare",
  "description": "내 PC·노트북끼리 폴더 공유, 드라이브 연결, 짝 맺기를 한 창에서",
- "version": "0.8.0",
- "date": "2026-12-03",
+ "version": "0.9.21",
+ "date": "2026-12-04",
  "channel": "release",
- "tag": "networkshare-v0.8.0",
+ "tag": "networkshare-v0.9.21",
  "setup": {
-  "file": "NetworkShare_0.8.0_x64-setup.exe",
-  "url": "https://github.com/eden-0721/BSkang_SW/releases/download/networkshare-v0.8.0/NetworkShare_0.8.0_x64-setup.exe",
-  "sha256": "52a374c3d7d452e8121a94a4f3ee5e9a2f0bde45c961023da59e5ee44d6da75f",
-  "size": 1698545
+  "file": "NetworkShare_0.9.21_x64-setup.exe",
+  "url": "https://github.com/eden-0721/BSkang_SW/releases/download/networkshare-v0.9.21/NetworkShare_0.9.21_x64-setup.exe",
+  "sha256": "bb294afcb061099d1259166bd392bfec42a74f88a2867ce3f918ed02984496c6",
+  "size": 2001037
  },
  "update": {
   "file": "networkshare.exe",
-  "url": "https://github.com/eden-0721/BSkang_SW/releases/download/networkshare-v0.8.0/networkshare.exe",
-  "sha256": "6fc0932c99eedf07d9e9f6e8c58c648a585e2da3017b5b0f61fdbe2c9c292022",
-  "size": 4810240,
-  "signature": "ab600fc7c1c011194b4fddb2c45b08e47abb9745074e22f316292a022340fff0f385e41338cffaaad4705c43432a97037f764af371db5f6441dc52253a07a207"
+  "url": "https://github.com/eden-0721/BSkang_SW/releases/download/networkshare-v0.9.21/networkshare.exe",
+  "sha256": "4f0ca200f93758845c28ac4fe9b2ca1f851a69bff8a029afe90d123e5101a210",
+  "size": 5717504,
+  "signature": "055fa479cd6e8912f49a631ae181e6c2c0527b1fed41032a8c7ac2caed97e6da03da959271c4cccb7f8478b0284f6d17abf47ad7a212a2b143c1590205a9ec00"
  },
  "notes": [
   {
-   "v": "0.8.0",
-   "date": "2026-12-03",
+   "v": "0.9.21",
+   "date": "2026-12-04",
    "title": "업데이트",
    "items": [
-    "파일 끌어 옮기기 고침",
-    "폰 사진(폰 브라우저로 보내기)",
-    "핫스팟",
-    "연결 지도",
-    "Windows와 함께 시작",
-    "모두 되돌리기·지울 때 정리",
-    "짝 끊김 알림·드라이브 오류 표시 등 사용성 개선",
-    "보안·안정성 점검"
-   ]
-  },
-  {
-   "v": "0.2.2",
-   "date": "2026-12-03",
-   "title": "업데이트",
-   "items": [
-    "새 버전을 줄 수 있는 기기만 받을 곳으로 보여요",
-    "기기에서 받기가 실패하면 인터넷에서 받아요",
-    "새 버전을 넘겨줄 준비를 더 빨리 마쳐요"
-   ]
-  },
-  {
-   "v": "0.2.1",
-   "date": "2026-12-03",
-   "title": "업데이트",
-   "items": [
-    "상대 PC의 프로그램을 꺼도 그 PC가 공유 중이면 드라이브(Z: 등)를 그대로 유지 (PC 자체가 없어졌을 때만 숨김)"
-   ]
-  },
-  {
-   "v": "0.2.0",
-   "date": "2026-12-03",
-   "title": "업데이트",
-   "items": [
-    "새 버전 받기: 짝 맺은 기기에 새 버전이 있으면 거기서 바로(인터넷 필요 없음), 없으면 다운로드 페이지에서",
-    "공유 만들기·중지: 공유 계정이 이미 폴더에 접근할 수 있으면 파일마다 권한을 쓰지 않아 바로 끝남",
-    "확인창이 뜨지 않는 PC에서는 '적용 중'으로 안내",
-    "다른 계정으로 연결돼 있으면 앱에서 끊고 다시 연결"
+    "폰을 무선으로 이으면 바로 목록에 나오고, USB처럼 사진을 보고 골라 복사해요",
+    "핫스팟에서 막힌 길은 [폰 연결]에서 바로 열어요",
+    "0.8.0 뒤로 공용 네트워크 보호, 프린터·스캔, 인터넷 진단, 블루투스·USB 장치 화면이 더해졌어요"
    ]
   }
  ],
- "page": "https://github.com/eden-0721/BSkang_SW/releases/tag/networkshare-v0.8.0",
+ "page": "https://github.com/eden-0721/BSkang_SW/releases/tag/networkshare-v0.9.21",
  "private": false,
  "source": "https://github.com/eden-0721/networkshare"
 }
