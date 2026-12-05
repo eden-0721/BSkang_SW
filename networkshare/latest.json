@@ -2,24 +2,33 @@
  "app": "networkshare",
  "name": "NetworkShare",
  "description": "내 PC·노트북끼리 폴더 공유, 드라이브 연결, 짝 맺기를 한 창에서",
- "version": "0.9.31",
+ "version": "0.9.32",
  "date": "2026-12-05",
  "channel": "release",
- "tag": "networkshare-v0.9.31",
+ "tag": "networkshare-v0.9.32",
  "setup": {
-  "file": "NetworkShare_0.9.31_x64-setup.exe",
-  "url": "https://github.com/eden-0721/BSkang_SW/releases/download/networkshare-v0.9.31/NetworkShare_0.9.31_x64-setup.exe",
-  "sha256": "23b8f5fa3102419f83a38293753b6f626676f1810f6d69fccf2551537d671430",
-  "size": 2126915
+  "file": "NetworkShare_0.9.32_x64-setup.exe",
+  "url": "https://github.com/eden-0721/BSkang_SW/releases/download/networkshare-v0.9.32/NetworkShare_0.9.32_x64-setup.exe",
+  "sha256": "66b857b6f1a8569904bb9c93278bae9a96f397a4ce295725848202d746dde0bc",
+  "size": 2129916
  },
  "update": {
   "file": "networkshare.exe",
-  "url": "https://github.com/eden-0721/BSkang_SW/releases/download/networkshare-v0.9.31/networkshare.exe",
-  "sha256": "f98c68339c18e41dc7a5c8741420e46538759a08a5af5bae490a7e0104354341",
-  "size": 5962752,
-  "signature": "df3d99fd6737e862dca3b17bc6627fd39157c396f2ae82337ee1e7625def7f50fe370e622e15207231cca9d8f9f816b603bbbfe8fb3a6b82e85df72803e35c04"
+  "url": "https://github.com/eden-0721/BSkang_SW/releases/download/networkshare-v0.9.32/networkshare.exe",
+  "sha256": "5786dfa696421e56fe431f99c53d153fd244151770dadbc71192215428e8ba25",
+  "size": 5970944,
+  "signature": "a1726a5dfe446f62bb9f86e31d5d2a61cd2617710a24e438104a1083350027ea9b1f5579f775c58a4d583f95f0240b9e978883e3db017bc3b3a1287df782280e"
  },
  "notes": [
+  {
+   "v": "0.9.32",
+   "date": "2026-12-05",
+   "title": "업데이트",
+   "items": [
+    "지도: 공유기가 인터넷 주소를 바로 받으면 공유기 2겹으로 잘못 그리지 않음",
+    "지도: 다시 켜도 지난 지도를 바로 보여 줌"
+   ]
+  },
   {
    "v": "0.9.31",
    "date": "2026-12-05",
@@ -145,7 +154,7 @@
    ]
   }
  ],
- "page": "https://github.com/eden-0721/BSkang_SW/releases/tag/networkshare-v0.9.31",
+ "page": "https://github.com/eden-0721/BSkang_SW/releases/tag/networkshare-v0.9.32",
  "private": false,
  "source": "https://github.com/eden-0721/networkshare"
 }
