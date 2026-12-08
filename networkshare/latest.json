@@ -2,24 +2,33 @@
  "app": "networkshare",
  "name": "NetworkShare",
  "description": "내 PC·노트북끼리 폴더 공유, 드라이브 연결, 짝 맺기를 한 창에서",
- "version": "0.9.39",
+ "version": "0.9.40",
  "date": "2026-12-08",
  "channel": "release",
- "tag": "networkshare-v0.9.39",
+ "tag": "networkshare-v0.9.40",
  "setup": {
-  "file": "NetworkShare_0.9.39_x64-setup.exe",
-  "url": "https://github.com/eden-0721/BSkang_SW/releases/download/networkshare-v0.9.39/NetworkShare_0.9.39_x64-setup.exe",
-  "sha256": "e77fe3d08769c30149ecedd97a9519caf16b548dc3c0c5e62e4b2408f6bb1ddd",
-  "size": 2206089
+  "file": "NetworkShare_0.9.40_x64-setup.exe",
+  "url": "https://github.com/eden-0721/BSkang_SW/releases/download/networkshare-v0.9.40/NetworkShare_0.9.40_x64-setup.exe",
+  "sha256": "292eb9e9c9812cd0d257e7331c898b8e42f22de615d0f8994d5022547a56da6b",
+  "size": 2205326
  },
  "update": {
   "file": "networkshare.exe",
-  "url": "https://github.com/eden-0721/BSkang_SW/releases/download/networkshare-v0.9.39/networkshare.exe",
-  "sha256": "31a19094cb3b61e63f59a26767913c149f1eaed4c833dcd0e7262c88dd10e44a",
+  "url": "https://github.com/eden-0721/BSkang_SW/releases/download/networkshare-v0.9.40/networkshare.exe",
+  "sha256": "38e17f1453676a5c445a00896db4be20e9c2d544a0ebd1e4890951ef0339275d",
   "size": 6192640,
-  "signature": "97b92c24582520080a2ff7d65ddf212e04258e556ba29139ba5dcd7e245d410634fac9ce43436ca41db998c95b9517c03a5a87bbe719146ae065e3aed4abef09"
+  "signature": "0ce1a20803a39063711c0d4a636e37833b988ee29b8d3ac696e17ed35d6627e443ca3eb4bab40b42cbee252a45dd8657f04039b7e5ee59472331120fc1c9d60d"
  },
  "notes": [
+  {
+   "v": "0.9.40",
+   "date": "2026-12-08",
+   "title": "업데이트",
+   "items": [
+    "메뉴 정리: 인터넷 · 이 PC 묶음",
+    "새 ⏻ 전원 화면: 다운로드 끝나면 · 원격 켜기 · 배터리"
+   ]
+  },
   {
    "v": "0.9.39",
    "date": "2026-12-08",
@@ -228,7 +237,7 @@
    ]
   }
  ],
- "page": "https://github.com/eden-0721/BSkang_SW/releases/tag/networkshare-v0.9.39",
+ "page": "https://github.com/eden-0721/BSkang_SW/releases/tag/networkshare-v0.9.40",
  "private": false,
  "source": "https://github.com/eden-0721/networkshare"
 }
