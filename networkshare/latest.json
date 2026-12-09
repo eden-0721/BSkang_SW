@@ -2,24 +2,32 @@
  "app": "networkshare",
  "name": "NetworkShare",
  "description": "내 PC·노트북끼리 폴더 공유, 드라이브 연결, 짝 맺기를 한 창에서",
- "version": "0.9.48",
+ "version": "0.9.49",
  "date": "2026-12-09",
  "channel": "release",
- "tag": "networkshare-v0.9.48",
+ "tag": "networkshare-v0.9.49",
  "setup": {
-  "file": "NetworkShare_0.9.48_x64-setup.exe",
-  "url": "https://github.com/eden-0721/BSkang_SW/releases/download/networkshare-v0.9.48/NetworkShare_0.9.48_x64-setup.exe",
-  "sha256": "3bdd56f2ddcbedd73cfbc581fd8ad98b921d94e7d5b10a48c4d9fd563a68e9b2",
-  "size": 2242408
+  "file": "NetworkShare_0.9.49_x64-setup.exe",
+  "url": "https://github.com/eden-0721/BSkang_SW/releases/download/networkshare-v0.9.49/NetworkShare_0.9.49_x64-setup.exe",
+  "sha256": "86b77b9a7cb0021905d16c14ade2317b24a3bed7d046c1fcfc9a160d2c543482",
+  "size": 2263959
  },
  "update": {
   "file": "networkshare.exe",
-  "url": "https://github.com/eden-0721/BSkang_SW/releases/download/networkshare-v0.9.48/networkshare.exe",
-  "sha256": "512eb3565a0c9296497a9bba2ee1ea04c73b1cd28520e15d41b444b9a257602b",
-  "size": 6300160,
-  "signature": "ed5973d0783fc56cf0fa98f8a46164b4594b0af8a0e2301fb28e2832f6da2cb113e65855058ae1269b84442e469826f5c3af8e45f8bc6c98f6c21e3b0437420f"
+  "url": "https://github.com/eden-0721/BSkang_SW/releases/download/networkshare-v0.9.49/networkshare.exe",
+  "sha256": "6ae3ad90718f18b8dbdf2897e36c4680e0ff8c31e730bebc80a2d6d64f212409",
+  "size": 6385152,
+  "signature": "df606911f11045616d3b0e90175f0bebe0562c94a599bbaadef01c9172b628b6a77cc440b9865924922d580fde2aaf6e00d254d12e8a0ce1ffc6123875c9ea09"
  },
  "notes": [
+  {
+   "v": "0.9.49",
+   "date": "2026-12-09",
+   "title": "업데이트",
+   "items": [
+    "저장된 와이파이 카드: 암호 보기·QR로 다른 기기 연결·암호 바꾸기·추가·지우기 / 회사·학교 계정 와이파이: 아이디·암호로 연결, 매달 1일에 바뀌는 암호를 저절로 바꿔 넣기"
+   ]
+  },
   {
    "v": "0.9.48",
    "date": "2026-12-09",
@@ -304,7 +312,7 @@
    ]
   }
  ],
- "page": "https://github.com/eden-0721/BSkang_SW/releases/tag/networkshare-v0.9.48",
+ "page": "https://github.com/eden-0721/BSkang_SW/releases/tag/networkshare-v0.9.49",
  "private": false,
  "source": "https://github.com/eden-0721/networkshare"
 }
