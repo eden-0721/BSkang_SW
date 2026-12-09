@@ -98,25 +98,19 @@
   {
    "app": "TechConsultHelper",
    "name": "기술지도 스마트 도우미",
-   "version": "1.0.15",
-   "date": "2026-11-05",
+   "version": "1.0.16",
+   "date": "2026-12-09",
    "description": "",
    "setup": {
-    "url": "https://github.com/eden-0721/TechConsultHelper/releases/download/techconsulthelper-v1.0.15/TechConsultHelper_Setup_v1.0.15.exe",
-    "size": 2265220
+    "url": "https://github.com/eden-0721/TechConsultHelper/releases/download/techconsulthelper-v1.0.16/TechConsultHelper_Setup_v1.0.16.exe",
+    "size": 2266744
    },
    "zip": {
-    "url": "https://github.com/eden-0721/TechConsultHelper/releases/download/techconsulthelper-v1.0.15/TechConsultHelper_v1.0.15.zip"
+    "url": "https://github.com/eden-0721/TechConsultHelper/releases/download/techconsulthelper-v1.0.16/TechConsultHelper_v1.0.16.zip"
    },
-   "page": "https://github.com/eden-0721/TechConsultHelper/releases/tag/techconsulthelper-v1.0.15",
+   "page": "https://github.com/eden-0721/TechConsultHelper/releases/tag/techconsulthelper-v1.0.16",
    "icon": "icon-64.png",
-   "private": true,
-   "prerelease": {
-    "version": "1.0.16",
-    "url": "https://github.com/eden-0721/TechConsultHelper/releases/download/techconsulthelper-v1.0.16/TechConsultHelper_Setup_v1.0.16.exe",
-    "zip": "https://github.com/eden-0721/TechConsultHelper/releases/download/techconsulthelper-v1.0.16/TechConsultHelper_v1.0.16.zip",
-    "page": "https://github.com/eden-0721/TechConsultHelper/releases/tag/techconsulthelper-v1.0.16"
-   }
+   "private": true
   },
   {
    "app": "photo-organize",
