@@ -1,0 +1,26 @@
+{
+    "app":  "TechConsultHelper",
+    "name":  "기술지도 스마트 도우미",
+    "version":  "1.0.16",
+    "tag":  "techconsulthelper-v1.0.16",
+    "date":  "2026-12-09",
+    "private":  true,
+    "page":  "https://github.com/eden-0721/TechConsultHelper/releases/tag/techconsulthelper-v1.0.16",
+    "setup":  {
+                  "file":  "TechConsultHelper_Setup_v1.0.16.exe",
+                  "url":  "https://github.com/eden-0721/TechConsultHelper/releases/download/techconsulthelper-v1.0.16/TechConsultHelper_Setup_v1.0.16.exe",
+                  "size":  2266744,
+                  "sha256":  "459fdda993c6a569db95f238298415b3799e8bbeb54aa9549b94fcff89248d3a"
+              },
+    "zip":  {
+                "file":  "TechConsultHelper_v1.0.16.zip",
+                "url":  "https://github.com/eden-0721/TechConsultHelper/releases/download/techconsulthelper-v1.0.16/TechConsultHelper_v1.0.16.zip",
+                "size":  193514,
+                "sha256":  "29e313eb02e7ef7b60822ea24d7367c8ff6f4257910715e7dbaef21ba352993e"
+            },
+    "notes":  [
+                  "출장·휴가 불러오기가 화면에 보이는 줄만 읽던 문제: 표 데이터를 신청번호로 확인해 전체를 읽고, 안 되면 스크롤 막대 → 마우스 휠 → Page Down 으로 끝까지 내리며 모음",
+                  "그래도 덜 읽히면 안내 줄의 [📋 진단 복사]로 표 구조(개인 정보 없음)를 복사해 보낼 수 있음"
+              ],
+    "publishedAt":  "2026-12-09T04:01:06Z"
+}
