@@ -224,14 +224,14 @@
   {
    "app": "networkshare",
    "name": "NetworkShare",
-   "version": "0.9.49",
+   "version": "0.9.50",
    "date": "2026-12-09",
    "description": "내 PC·노트북끼리 폴더 공유, 드라이브 연결, 짝 맺기를 한 창에서",
    "setup": {
-    "url": "https://github.com/eden-0721/BSkang_SW/releases/download/networkshare-v0.9.49/NetworkShare_0.9.49_x64-setup.exe",
-    "size": 2263959
+    "url": "https://github.com/eden-0721/BSkang_SW/releases/download/networkshare-v0.9.50/NetworkShare_0.9.50_x64-setup.exe",
+    "size": 2263953
    },
-   "page": "https://github.com/eden-0721/BSkang_SW/releases/tag/networkshare-v0.9.49",
+   "page": "https://github.com/eden-0721/BSkang_SW/releases/tag/networkshare-v0.9.50",
    "icon": "icon-64.png"
   },
   {
