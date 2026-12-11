@@ -2,17 +2,26 @@
  "app": "foldersync",
  "name": "FolderSync",
  "description": "노트북에 만든 폴더만 PC 원본과 양방향으로 맞추는 실시간 폴더 동기화 · 외장하드 백업",
- "version": "0.8.4",
- "date": "2026-12-03",
+ "version": "0.8.5",
+ "date": "2026-12-11",
  "channel": "release",
- "tag": "v0.8.4",
+ "tag": "v0.8.5",
  "setup": {
-  "file": "FolderSync_0.8.4_x64-setup.exe",
-  "url": "https://github.com/eden-0721/foldersync-releases/releases/download/v0.8.4/FolderSync_0.8.4_x64-setup.exe",
-  "sha256": "8ee8210c17a893d6f44fd2c534056fd023bfc0ae36c9e92afc4ead31d15c29b1",
-  "size": 3203034
+  "file": "FolderSync_0.8.5_x64-setup.exe",
+  "url": "https://github.com/eden-0721/foldersync-releases/releases/download/v0.8.5/FolderSync_0.8.5_x64-setup.exe",
+  "sha256": "8c968f5f438acbc78d98e6385a54328f89496af9bddb04559f98c6ca6b183c26",
+  "size": 3204612
  },
  "notes": [
+  {
+   "v": "0.8.5",
+   "date": "2026-12-11",
+   "title": "업데이트",
+   "items": [
+    "트레이 아이콘: 일부 작업만 연결 안 됨·일시정지면 회색 대신 초록 체크에 회색 점",
+    "트레이 풍선 글에 연결 안 됨·일시정지 수 표시"
+   ]
+  },
   {
    "v": "0.8.4",
    "date": "2026-12-03",
@@ -228,7 +237,7 @@
    ]
   }
  ],
- "page": "https://github.com/eden-0721/foldersync-releases/releases/tag/v0.8.4",
+ "page": "https://github.com/eden-0721/foldersync-releases/releases/tag/v0.8.5",
  "private": false,
  "source": "https://github.com/eden-0721/foldersync"
 }

@@ -209,15 +209,15 @@
    "name": "FolderSync",
    "description": "노트북에 만든 폴더만 PC 원본과 양방향으로 맞추는 실시간 폴더 동기화 · 외장하드 백업",
    "icon": "icon-64.png",
-   "version": "0.8.4",
-   "date": "2026-12-03",
+   "version": "0.8.5",
+   "date": "2026-12-11",
    "setup": {
-    "file": "FolderSync_0.8.4_x64-setup.exe",
-    "url": "https://github.com/eden-0721/foldersync-releases/releases/download/v0.8.4/FolderSync_0.8.4_x64-setup.exe",
-    "sha256": "8ee8210c17a893d6f44fd2c534056fd023bfc0ae36c9e92afc4ead31d15c29b1",
-    "size": 3203034
+    "file": "FolderSync_0.8.5_x64-setup.exe",
+    "url": "https://github.com/eden-0721/foldersync-releases/releases/download/v0.8.5/FolderSync_0.8.5_x64-setup.exe",
+    "sha256": "8c968f5f438acbc78d98e6385a54328f89496af9bddb04559f98c6ca6b183c26",
+    "size": 3204612
    },
-   "page": "https://github.com/eden-0721/foldersync-releases/releases/tag/v0.8.4",
+   "page": "https://github.com/eden-0721/foldersync-releases/releases/tag/v0.8.5",
    "private": false,
    "source": "https://github.com/eden-0721/foldersync"
   },
