@@ -2,24 +2,32 @@
  "app": "networkshare",
  "name": "NetworkShare",
  "description": "내 PC·노트북끼리 폴더 공유, 드라이브 연결, 짝 맺기를 한 창에서",
- "version": "0.9.74",
- "date": "2026-12-15",
+ "version": "0.9.75",
+ "date": "2026-12-16",
  "channel": "release",
- "tag": "networkshare-v0.9.74",
+ "tag": "networkshare-v0.9.75",
  "setup": {
-  "file": "NetworkShare_0.9.74_x64-setup.exe",
-  "url": "https://github.com/eden-0721/BSkang_SW/releases/download/networkshare-v0.9.74/NetworkShare_0.9.74_x64-setup.exe",
-  "sha256": "9257e540125a3bade8df1f0f1fa0aa31b890df820bbe70cb967932353dda58bb",
-  "size": 2558612
+  "file": "NetworkShare_0.9.75_x64-setup.exe",
+  "url": "https://github.com/eden-0721/BSkang_SW/releases/download/networkshare-v0.9.75/NetworkShare_0.9.75_x64-setup.exe",
+  "sha256": "3864a0625ee7203068a6c0ea3956cdb389bf8a458dc8e0dac004318b5378a78c",
+  "size": 2588882
  },
  "update": {
   "file": "networkshare.exe",
-  "url": "https://github.com/eden-0721/BSkang_SW/releases/download/networkshare-v0.9.74/networkshare.exe",
-  "sha256": "2a2ede5f87e1aaf0ddbbae248406d786399cdc122f274b548e0832c298dc1909",
-  "size": 7269376,
-  "signature": "7bedf92eb86f884afa2c47cfd3c71e80002504a8a2d48091446c804a148c88469615cc7488b64456a4b6b75f4ee6bf7a227e26a4a86b2a951308ff511d1c6204"
+  "url": "https://github.com/eden-0721/BSkang_SW/releases/download/networkshare-v0.9.75/networkshare.exe",
+  "sha256": "3f00ce28460a32c9940739d20d02f7e609f04acc513e3a108772da8fbdec6e5a",
+  "size": 7361536,
+  "signature": "2e98ff784654707f0f0a458d0ab6752f2926fb6feeeb2f5a60d9a9d61009fecf92a273274a82a2031acf562995fec9b925b5a6c6e101788d8c9c7f34902ab808"
  },
  "notes": [
+  {
+   "v": "0.9.75",
+   "date": "2026-12-16",
+   "title": "업데이트",
+   "items": [
+    "블루투스·USB 화면에 포트 그림이 생겼어요: 화면 단자(HDMI·DP), USB, 허브, 랜에 무엇이 꽂혔고 어디가 비었는지 보여요. USB 구멍의 실제 자리는 한 번만 알려 주면 기억하고, 꽂혀 있는 모니터를 여기서 켜고 끌 수 있어요"
+   ]
+  },
   {
    "v": "0.9.74",
    "date": "2026-12-15",
@@ -498,7 +506,7 @@
    ]
   }
  ],
- "page": "https://github.com/eden-0721/BSkang_SW/releases/tag/networkshare-v0.9.74",
+ "page": "https://github.com/eden-0721/BSkang_SW/releases/tag/networkshare-v0.9.75",
  "private": false,
  "source": "https://github.com/eden-0721/networkshare"
 }
