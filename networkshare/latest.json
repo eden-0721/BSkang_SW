@@ -2,24 +2,36 @@
  "app": "networkshare",
  "name": "NetworkShare",
  "description": "내 PC·노트북끼리 폴더 공유, 드라이브 연결, 짝 맺기를 한 창에서",
- "version": "0.9.75",
+ "version": "0.9.76",
  "date": "2026-12-16",
  "channel": "release",
- "tag": "networkshare-v0.9.75",
+ "tag": "networkshare-v0.9.76",
  "setup": {
-  "file": "NetworkShare_0.9.75_x64-setup.exe",
-  "url": "https://github.com/eden-0721/BSkang_SW/releases/download/networkshare-v0.9.75/NetworkShare_0.9.75_x64-setup.exe",
-  "sha256": "3864a0625ee7203068a6c0ea3956cdb389bf8a458dc8e0dac004318b5378a78c",
-  "size": 2588882
+  "file": "NetworkShare_0.9.76_x64-setup.exe",
+  "url": "https://github.com/eden-0721/BSkang_SW/releases/download/networkshare-v0.9.76/NetworkShare_0.9.76_x64-setup.exe",
+  "sha256": "d8e78d06ded05af4c2dc0b0ef2e497c791b62c7571f144d36b86e5dd97e921e9",
+  "size": 2635110
  },
  "update": {
   "file": "networkshare.exe",
-  "url": "https://github.com/eden-0721/BSkang_SW/releases/download/networkshare-v0.9.75/networkshare.exe",
-  "sha256": "3f00ce28460a32c9940739d20d02f7e609f04acc513e3a108772da8fbdec6e5a",
-  "size": 7361536,
-  "signature": "2e98ff784654707f0f0a458d0ab6752f2926fb6feeeb2f5a60d9a9d61009fecf92a273274a82a2031acf562995fec9b925b5a6c6e101788d8c9c7f34902ab808"
+  "url": "https://github.com/eden-0721/BSkang_SW/releases/download/networkshare-v0.9.76/networkshare.exe",
+  "sha256": "93288b77058e440216d408adadf32a65c3b26ebddc7c9fd763f721b2bf64980a",
+  "size": 7519744,
+  "signature": "7e22b01bd12fdba7528a90f4ce8fc51daf73da5b6dec11718b4f2be27495cd3da27bcff4c6ae687288d8271a3d3fd4978066022ddc84425bfa3f29bceaf3ef04"
  },
  "notes": [
+  {
+   "v": "0.9.76",
+   "date": "2026-12-16",
+   "title": "업데이트",
+   "items": [
+    "배터리 수명 지키기: ASUS 노트북은 충전을 60~90%까지만, 하루만 100%도 돼요",
+    "다 찼을 때·얼마 안 남았을 때 알림 (다른 내 PC에도)",
+    "이 망의 공유 폴더·프린터 찾기: 열기, 드라이브로 연결, 프린터 연결",
+    "소리 나오는 곳 바꾸기, 화면 밝기, 잠들지 않기",
+    "장치·전원·공유·프린터 화면을 탭으로 정리, 독 위젯 3개"
+   ]
+  },
   {
    "v": "0.9.75",
    "date": "2026-12-16",
@@ -506,7 +518,7 @@
    ]
   }
  ],
- "page": "https://github.com/eden-0721/BSkang_SW/releases/tag/networkshare-v0.9.75",
+ "page": "https://github.com/eden-0721/BSkang_SW/releases/tag/networkshare-v0.9.76",
  "private": false,
  "source": "https://github.com/eden-0721/networkshare"
 }
