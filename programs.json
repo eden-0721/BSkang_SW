@@ -257,6 +257,19 @@
    },
    "page": "https://github.com/eden-0721/test_reports/releases/tag/testreport-v2.35.0",
    "source": "https://github.com/eden-0721/test_reports"
+  },
+  {
+   "app": "meetdesk",
+   "name": "MeetDesk",
+   "version": "0.2.0",
+   "date": "2026-12-21",
+   "description": "회의실 모니터를 독립된 화면처럼: 조작권 전환, 창 보내기·가져오기, 회의실 화면 보기, 소리 나누기",
+   "setup": {
+    "url": "https://github.com/eden-0721/BSkang_SW/releases/download/meetdesk-v0.2.0/meetdesk.exe",
+    "size": 935936
+   },
+   "page": "https://github.com/eden-0721/BSkang_SW/releases/tag/meetdesk-v0.2.0",
+   "icon": "icon-64.png"
   }
  ],
  "shared": [
