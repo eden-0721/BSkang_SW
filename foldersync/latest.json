@@ -2,17 +2,27 @@
  "app": "foldersync",
  "name": "FolderSync",
  "description": "노트북에 만든 폴더만 PC 원본과 양방향으로 맞추는 실시간 폴더 동기화 · 외장하드 백업",
- "version": "0.8.6",
+ "version": "0.8.7",
  "date": "2026-12-20",
  "channel": "release",
- "tag": "v0.8.6",
+ "tag": "v0.8.7",
  "setup": {
-  "file": "FolderSync_0.8.6_x64-setup.exe",
-  "url": "https://github.com/eden-0721/foldersync-releases/releases/download/v0.8.6/FolderSync_0.8.6_x64-setup.exe",
-  "sha256": "ab089d0de5455255e3d9c0c81f0c5b8ac1ebc63895646fd7fd62751b59f7f374",
-  "size": 3206172
+  "file": "FolderSync_0.8.7_x64-setup.exe",
+  "url": "https://github.com/eden-0721/foldersync-releases/releases/download/v0.8.7/FolderSync_0.8.7_x64-setup.exe",
+  "sha256": "59043df43e832a178ba329605436a4bd685f60c494d9be710ba5e9f5918dfebf",
+  "size": 3213252
  },
  "notes": [
+  {
+   "v": "0.8.7",
+   "date": "2026-12-20",
+   "title": "업데이트",
+   "items": [
+    "작업 설정에서 폴더 경로와 이름표를 바꿀 수 있음 (바꾸면 처음 동기화처럼 비교표부터 보여 줌)",
+    "지운 작업이 쓰던 폴더나 컴퓨터 이름이 바뀌어 막히면 [이 작업으로 쓰기]·[이 컴퓨터에서 이어서 하기]",
+    "작업을 지우면 폴더의 표식 파일도 치움"
+   ]
+  },
   {
    "v": "0.8.6",
    "date": "2026-12-20",
@@ -245,7 +255,7 @@
    ]
   }
  ],
- "page": "https://github.com/eden-0721/foldersync-releases/releases/tag/v0.8.6",
+ "page": "https://github.com/eden-0721/foldersync-releases/releases/tag/v0.8.7",
  "private": false,
  "source": "https://github.com/eden-0721/foldersync"
 }
