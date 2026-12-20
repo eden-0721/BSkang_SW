@@ -2,17 +2,25 @@
  "app": "foldersync",
  "name": "FolderSync",
  "description": "노트북에 만든 폴더만 PC 원본과 양방향으로 맞추는 실시간 폴더 동기화 · 외장하드 백업",
- "version": "0.8.8",
+ "version": "0.8.9",
  "date": "2026-12-20",
  "channel": "release",
- "tag": "v0.8.8",
+ "tag": "v0.8.9",
  "setup": {
-  "file": "FolderSync_0.8.8_x64-setup.exe",
-  "url": "https://github.com/eden-0721/foldersync-releases/releases/download/v0.8.8/FolderSync_0.8.8_x64-setup.exe",
-  "sha256": "8b10f49c247ce654844e168abc25e338c4a51f383aaf394b2840391e2c1b00b3",
-  "size": 3220261
+  "file": "FolderSync_0.8.9_x64-setup.exe",
+  "url": "https://github.com/eden-0721/foldersync-releases/releases/download/v0.8.9/FolderSync_0.8.9_x64-setup.exe",
+  "sha256": "f974712fbd5752e257bd0a9bd77377f807939c14ce6ef2538d2cd2442e0ebe57",
+  "size": 3220849
  },
  "notes": [
+  {
+   "v": "0.8.9",
+   "date": "2026-12-20",
+   "title": "업데이트",
+   "items": [
+    "받는 쪽 파일과 크기·내용이 같으면 복사하지 않고 수정 시각만 맞춤 (보관함에 똑같은 파일이 쌓이지 않음)"
+   ]
+  },
   {
    "v": "0.8.8",
    "date": "2026-12-20",
@@ -264,7 +272,7 @@
    ]
   }
  ],
- "page": "https://github.com/eden-0721/foldersync-releases/releases/tag/v0.8.8",
+ "page": "https://github.com/eden-0721/foldersync-releases/releases/tag/v0.8.9",
  "private": false,
  "source": "https://github.com/eden-0721/foldersync"
 }
