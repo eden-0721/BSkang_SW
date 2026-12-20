@@ -2,17 +2,25 @@
  "app": "foldersync",
  "name": "FolderSync",
  "description": "노트북에 만든 폴더만 PC 원본과 양방향으로 맞추는 실시간 폴더 동기화 · 외장하드 백업",
- "version": "0.8.9",
+ "version": "0.9.0",
  "date": "2026-12-20",
  "channel": "release",
- "tag": "v0.8.9",
+ "tag": "v0.9.0",
  "setup": {
-  "file": "FolderSync_0.8.9_x64-setup.exe",
-  "url": "https://github.com/eden-0721/foldersync-releases/releases/download/v0.8.9/FolderSync_0.8.9_x64-setup.exe",
-  "sha256": "f974712fbd5752e257bd0a9bd77377f807939c14ce6ef2538d2cd2442e0ebe57",
-  "size": 3220849
+  "file": "FolderSync_0.9.0_x64-setup.exe",
+  "url": "https://github.com/eden-0721/foldersync-releases/releases/download/v0.9.0/FolderSync_0.9.0_x64-setup.exe",
+  "sha256": "d64f0e56f5b2e272f8a8cfaa27c053a2e66f7697d77ac4c4a425d2b989df6ae5",
+  "size": 3222886
  },
  "notes": [
+  {
+   "v": "0.9.0",
+   "date": "2026-12-20",
+   "title": "업데이트",
+   "items": [
+    "동기화가 쓴 파일의 변경 알림으로 동기화를 한 번 더 돌지 않음 (쓸데없는 검사 줄임)"
+   ]
+  },
   {
    "v": "0.8.9",
    "date": "2026-12-20",
@@ -272,7 +280,7 @@
    ]
   }
  ],
- "page": "https://github.com/eden-0721/foldersync-releases/releases/tag/v0.8.9",
+ "page": "https://github.com/eden-0721/foldersync-releases/releases/tag/v0.9.0",
  "private": false,
  "source": "https://github.com/eden-0721/foldersync"
 }
