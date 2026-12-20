@@ -2,24 +2,32 @@
  "app": "networkshare",
  "name": "NetworkShare",
  "description": "내 PC·노트북끼리 폴더 공유, 드라이브 연결, 짝 맺기를 한 창에서",
- "version": "0.9.101",
- "date": "2026-12-19",
+ "version": "0.9.102",
+ "date": "2026-12-20",
  "channel": "release",
- "tag": "networkshare-v0.9.101",
+ "tag": "networkshare-v0.9.102",
  "setup": {
-  "file": "NetworkShare_0.9.101_x64-setup.exe",
-  "url": "https://github.com/eden-0721/BSkang_SW/releases/download/networkshare-v0.9.101/NetworkShare_0.9.101_x64-setup.exe",
-  "sha256": "36f6d5622106d533c24c6f9e972e07ee0c0aba1486eb61f3f638d4e3ecb889f9",
-  "size": 3065814
+  "file": "NetworkShare_0.9.102_x64-setup.exe",
+  "url": "https://github.com/eden-0721/BSkang_SW/releases/download/networkshare-v0.9.102/NetworkShare_0.9.102_x64-setup.exe",
+  "sha256": "b5a98203f399f8c59cb138936169f9ce4de8b17fbfc4d5d9244bdd43f13d3139",
+  "size": 3068446
  },
  "update": {
   "file": "networkshare.exe",
-  "url": "https://github.com/eden-0721/BSkang_SW/releases/download/networkshare-v0.9.101/networkshare.exe",
-  "sha256": "7e77f9e453bd0ed2289b9f3159a574a5d43a24d494d440f25e465b394421e7a2",
-  "size": 8958464,
-  "signature": "3e1420ca7e01f24eb1f0e89e75a88205fcb712421e834bd5250be6640fbf6f644ef5ed16a39c001ff52fd0939899ed7bec406e8afa94321788c6de2470fc4a0f"
+  "url": "https://github.com/eden-0721/BSkang_SW/releases/download/networkshare-v0.9.102/networkshare.exe",
+  "sha256": "64a1cdddf760ef380668fd077f45af2b8cf53a831ad6f03d9ebf26027af08caf",
+  "size": 8961024,
+  "signature": "d79b15abc94183c4ec61bae6d4b6f13b706f3664f8476e70466556357503c71da42d78b259a3805cdab97e976fea7e6dcdf9c6709e74bc904d62108c103e620b"
  },
  "notes": [
+  {
+   "v": "0.9.102",
+   "date": "2026-12-20",
+   "title": "업데이트",
+   "items": [
+    "폰 화면에 '관리' 탭: 폰의 발열·배터리 건강·앱 크기·안 쓰는 앱·권한·데이터·글자 크기·광고 차단 DNS (폰 앱 1.0.12와 함께)"
+   ]
+  },
   {
    "v": "0.9.101",
    "date": "2026-12-19",
@@ -775,7 +783,7 @@
    ]
   }
  ],
- "page": "https://github.com/eden-0721/BSkang_SW/releases/tag/networkshare-v0.9.101",
+ "page": "https://github.com/eden-0721/BSkang_SW/releases/tag/networkshare-v0.9.102",
  "private": false,
  "source": "https://github.com/eden-0721/networkshare"
 }
