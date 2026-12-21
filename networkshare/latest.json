@@ -2,24 +2,32 @@
  "app": "networkshare",
  "name": "NetworkShare",
  "description": "내 PC·노트북끼리 폴더 공유, 드라이브 연결, 짝 맺기를 한 창에서",
- "version": "0.9.113",
+ "version": "0.9.115",
  "date": "2026-12-21",
  "channel": "release",
- "tag": "networkshare-v0.9.113",
+ "tag": "networkshare-v0.9.115",
  "setup": {
-  "file": "NetworkShare_0.9.113_x64-setup.exe",
-  "url": "https://github.com/eden-0721/BSkang_SW/releases/download/networkshare-v0.9.113/NetworkShare_0.9.113_x64-setup.exe",
-  "sha256": "92243e099a2c425d808a50ba9cfb24b921dac7e0d3aa5af2b7cf1107e70a64de",
-  "size": 3121944
+  "file": "NetworkShare_0.9.115_x64-setup.exe",
+  "url": "https://github.com/eden-0721/BSkang_SW/releases/download/networkshare-v0.9.115/NetworkShare_0.9.115_x64-setup.exe",
+  "sha256": "f6bb435b42605e120c7ab85a868168b0e0e654d16edb5ec49b5e8b7d85d6a020",
+  "size": 3122467
  },
  "update": {
   "file": "networkshare.exe",
-  "url": "https://github.com/eden-0721/BSkang_SW/releases/download/networkshare-v0.9.113/networkshare.exe",
-  "sha256": "1904ea2a1d14639f22d891e0388cc6308e7a0115c43c4d7d4850e5d651cbd83e",
-  "size": 9107968,
-  "signature": "ca0613d0f72c422d29d75017e18a45b210054ae29278a4a62ad283c64290c21c481e07a2df65e025786dfcb3c8124392a30f4f380ce53acc7d8cda3898f09e04"
+  "url": "https://github.com/eden-0721/BSkang_SW/releases/download/networkshare-v0.9.115/networkshare.exe",
+  "sha256": "b589ecba2811ce805acf346a875619cdd22dfa820ab7b31f7e9608f47cccb8ed",
+  "size": 9108992,
+  "signature": "4f46fedc812867e5d081ba0f61dcbc221b2b799209f4f6106ff442f76fbeec8c63d28aac995a9d7e2d5419dbe3e16c41903a317fb5120919d603f08f7179e107"
  },
  "notes": [
+  {
+   "v": "0.9.115",
+   "date": "2026-12-21",
+   "title": "업데이트",
+   "items": [
+    "노트북 화면을 세로로 띄울 때 '어둡게'가 노트북 화면 아래쪽까지 다 가려요. USB로 꽂은 폰과 케이블만으로 짝 맺을 수 있어요(폰 화면의 [짝 맺기])"
+   ]
+  },
   {
    "v": "0.9.113",
    "date": "2026-12-21",
@@ -871,7 +879,7 @@
    ]
   }
  ],
- "page": "https://github.com/eden-0721/BSkang_SW/releases/tag/networkshare-v0.9.113",
+ "page": "https://github.com/eden-0721/BSkang_SW/releases/tag/networkshare-v0.9.115",
  "private": false,
  "source": "https://github.com/eden-0721/networkshare"
 }
