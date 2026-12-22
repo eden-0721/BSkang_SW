@@ -2,24 +2,35 @@
  "app": "meetdesk",
  "name": "MeetDesk",
  "description": "회의실 모니터를 독립된 화면처럼: 조작권 전환, 창 보내기·가져오기, 회의실 화면 보기, 소리 나누기",
- "version": "0.2.0",
- "date": "2026-12-21",
+ "version": "0.2.1",
+ "date": "2026-12-22",
  "channel": "release",
- "tag": "meetdesk-v0.2.0",
+ "tag": "meetdesk-v0.2.1",
  "setup": {
   "file": "meetdesk.exe",
-  "url": "https://github.com/eden-0721/BSkang_SW/releases/download/meetdesk-v0.2.0/meetdesk.exe",
-  "sha256": "e374619553e69feb8e554078a28b154365bbbca063e5572755c5ea8041133b52",
-  "size": 935936
+  "url": "https://github.com/eden-0721/BSkang_SW/releases/download/meetdesk-v0.2.1/meetdesk.exe",
+  "sha256": "3266e0f032e79c9972510cf567c428e4881a38c2a151d40de8a6bd586a862b0d",
+  "size": 939520
  },
  "update": {
   "file": "meetdesk.exe",
-  "url": "https://github.com/eden-0721/BSkang_SW/releases/download/meetdesk-v0.2.0/meetdesk.exe",
-  "sha256": "e374619553e69feb8e554078a28b154365bbbca063e5572755c5ea8041133b52",
-  "size": 935936,
-  "signature": "58646a6ff53f4016d94dea9ef25988d589aab39f0ae33d4086bdc083e7aab54f55005ec09ff3ce63ab99c7902b3c6f2353c607b752b1f1cc75cdc5776136550a"
+  "url": "https://github.com/eden-0721/BSkang_SW/releases/download/meetdesk-v0.2.1/meetdesk.exe",
+  "sha256": "3266e0f032e79c9972510cf567c428e4881a38c2a151d40de8a6bd586a862b0d",
+  "size": 939520,
+  "signature": "d5f9b684053bb90a2376360ab7419f19c6f6c6e4f5e4e5b2fbf3bcf1f2785eb167a18b6a554441d2fa56745f08e650243cbaf0c63465d6559802f842d9bcb40f"
  },
  "notes": [
+  {
+   "v": "0.2.1",
+   "date": "2026-12-22",
+   "title": "업데이트",
+   "items": [
+    "지난 회의에서 전체 화면이던 창이 다음 회의에 회의실로 돌아오지 않던 문제 고침",
+    "내 자리 화면 보기: 같은 화면을 한 번 더 누르면 조작 끝",
+    "전체 화면 보기 막대에 '보기 닫기' 추가",
+    "버튼 이름 정리 (내 자리 화면 보기, 조작권을 회의실로·내 자리로)"
+   ]
+  },
   {
    "v": "0.2.0",
    "date": "2026-12-21",
@@ -35,6 +46,6 @@
    ]
   }
  ],
- "page": "https://github.com/eden-0721/BSkang_SW/releases/tag/meetdesk-v0.2.0",
+ "page": "https://github.com/eden-0721/BSkang_SW/releases/tag/meetdesk-v0.2.1",
  "private": false
 }
