@@ -2,24 +2,34 @@
  "app": "networkshare",
  "name": "NetworkShare",
  "description": "내 PC·노트북끼리 폴더 공유, 드라이브 연결, 짝 맺기를 한 창에서",
- "version": "0.9.127",
- "date": "2026-12-27",
+ "version": "0.9.128",
+ "date": "2026-12-28",
  "channel": "release",
- "tag": "networkshare-v0.9.127",
+ "tag": "networkshare-v0.9.128",
  "setup": {
-  "file": "NetworkShare_0.9.127_x64-setup.exe",
-  "url": "https://github.com/eden-0721/BSkang_SW/releases/download/networkshare-v0.9.127/NetworkShare_0.9.127_x64-setup.exe",
-  "sha256": "314599060dff82c3a4bceed20140f05b6ea2c11dec8a0514cec272224fa01220",
-  "size": 3157820
+  "file": "NetworkShare_0.9.128_x64-setup.exe",
+  "url": "https://github.com/eden-0721/BSkang_SW/releases/download/networkshare-v0.9.128/NetworkShare_0.9.128_x64-setup.exe",
+  "sha256": "14e20650af431185eff51f97d2c11c02db4cbe6804f75b967064b1919d139bd5",
+  "size": 3170279
  },
  "update": {
   "file": "networkshare.exe",
-  "url": "https://github.com/eden-0721/BSkang_SW/releases/download/networkshare-v0.9.127/networkshare.exe",
-  "sha256": "8c3a8f64ace9e5446f8029962933a91305fbac3a6c9770c4186820b59b94cbd9",
-  "size": 9185792,
-  "signature": "069337cc09a947ad439684bd6bc687982fefde92c1d81cfee112c30aa9f9fd12b059be03a514b374feacf63e6d264cb1ac94a6088a067d523bfb9f2547faf806"
+  "url": "https://github.com/eden-0721/BSkang_SW/releases/download/networkshare-v0.9.128/networkshare.exe",
+  "sha256": "1845896a5b881d810980c5481f4bd32cc621bf4c2afef48d73589924b22b59ea",
+  "size": 9218560,
+  "signature": "e0497bf3dcafb6529d9abdb6ff901f4ee0ff946065951d2c4e37016fe1366f5216ea92d13bd11913b47ee9286376ac943d2e41f85d52be1b02250369e068560b"
  },
  "notes": [
+  {
+   "v": "0.9.128",
+   "date": "2026-12-28",
+   "title": "업데이트",
+   "items": [
+    "폰 핫스팟(와이파이)에 안 붙을 때 어디서 막혔는지 보여 줘요: 찾기·응답·암호 확인·연결 가운데 멈춘 곳과 Windows가 남긴 이유",
+    "전파가 붐비는지, 신호가 약한지, 누가 끊어 내는지 가려서 해결 방법을 버튼과 함께 보여 줘요 (와이파이 목록의 '왜 안 됐는지 보기')",
+    "폰 앱 1.0.19: 핫스팟 탭에서 보내는 폰을 점검하고, 받는 기기에 뜬 말별 해결 방법과 직접 붙어 보는 시험"
+   ]
+  },
   {
    "v": "0.9.127",
    "date": "2026-12-27",
@@ -996,7 +1006,7 @@
    ]
   }
  ],
- "page": "https://github.com/eden-0721/BSkang_SW/releases/tag/networkshare-v0.9.127",
+ "page": "https://github.com/eden-0721/BSkang_SW/releases/tag/networkshare-v0.9.128",
  "private": false,
  "source": "https://github.com/eden-0721/networkshare"
 }
